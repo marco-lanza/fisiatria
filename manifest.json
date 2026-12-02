@@ -1,0 +1,13 @@
+{
+  "name": "Fisiatria",
+  "short_name": "Fisiatria",
+  "start_url": "./",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icona.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
